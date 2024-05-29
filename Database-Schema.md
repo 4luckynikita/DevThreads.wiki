@@ -1,5 +1,5 @@
 ## Image
-![dbdiagram.io Schema](https://res.cloudinary.com/dkxfjbynk/image/upload/v1716984633/Screenshot_2024-05-29_at_5.10.17_AM_d7a4d0.png)
+![dbdiagram.io Schema](https://res.cloudinary.com/dkxfjbynk/image/upload/v1716986043/Screenshot_2024-05-29_at_5.33.45_AM_pzajs7.png)
 ## Raw dbdiagam.io code:
 ```
 Table Users {
@@ -8,6 +8,11 @@ Table Users {
   first_name varchar(25)
   last_name varchar(25)
   address varchar(255)
+  city varchar(25)
+  state varchar(2)
+  zipcode varchar(5)
+  phone integer
+  is_employee boolean
   created_at datetime
   updated_at datetime
 }
