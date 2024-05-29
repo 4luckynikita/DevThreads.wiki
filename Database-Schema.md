@@ -1,1 +1,1 @@
-blank
+# Database Schema
