@@ -1,2 +1,31 @@
 # DevThreads Feature List
-# As mentioned on the homepage, 
+As mentioned on the homepage, DevThreads is a mock site that sells clothing catered to stereotypical big city software engineers. DevThreads intends to be along the lines of other clothing brand websites, featuring apparel, a cart, a way to place, and the ability to track these orders. DevThreads is a one stop shop for any pants, flannels, dress shoes, or suits one might want to present their fullstack project while looking stylish!
+## Users (CRUD - not for credit)
+* Users are able to view the site without an account
+* Users can create an account to start placing orders
+* Users can log into any account they created to see its related info
+* Users can edit their account details if need be
+* Users can delete their account if they no longer want it
+* (Extra) A demo user is provided to test functionality
+
+## Items 
+* Users are able to preview items in small containers on the homepage or related pages
+* Users can open the item page to view more info about the item
+* Users can add the item to their cart
+
+## Cart (CRUD - Full)
+* All signed in users are created a cart.
+* Users are able to add items to their cart in any quantity
+* Users are able to adjust quantity of items in their cart
+* Users can clear/delete their whole cart if need be
+
+# Orders (CRUD - Full)
+* Users are able to place/create an order through the cart
+* Users have a Orders page to view their orders and which items are in their order
+* Users are able to alter orders that haven't yet shipped
+* Users can cancel orders that haven't yet shipped
+
+# Bonus Goals
+* All image/file hosting done on AWS
+* Users can reorder past orders
+* Users can redeem gift cards
