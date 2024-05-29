@@ -1,5 +1,5 @@
 ## Image
-![dbdiagram.io Schema](https://res.cloudinary.com/dkxfjbynk/image/upload/v1716972483/Screenshot_2024-05-29_at_1.47.53_AM_vpgh11.png)
+![dbdiagram.io Schema](https://res.cloudinary.com/dkxfjbynk/image/upload/v1716984633/Screenshot_2024-05-29_at_5.10.17_AM_d7a4d0.png)
 ## Raw dbdiagam.io code:
 ```
 Table Users {
@@ -31,7 +31,7 @@ table CartItems {
   updated_at datetime
 }
 
-table Order {
+table Orders {
   id integer [primary key]
   user_id integer
   total integer
@@ -41,7 +41,7 @@ table Order {
   updated_at datetime
 }
 
-table OrderItem {
+table OrderItems {
   id integer [primary key]
   order_id integer
   item_id integer
@@ -49,9 +49,22 @@ table OrderItem {
   updated_at datetime
 }
 
+table Distributors {
+  id integer [primary key]
+  user_id integer
+  address varchar(25)
+  city varchar(25)
+  state varchar(2)
+  zipcode varchar(5)
+  phone integer
+  created_at datetime
+  updated_at datetime
+}
+
 Ref: CartItems.item_id > Items.id
 Ref: CartItems.user_id > Users.id
-Ref: Order.user_id > Users.id
-Ref: OrderItem.order_id > Order.id
-Ref: OrderItem.item_id > Items.id
+Ref: Orders.user_id > Users.id
+Ref: OrderItems.order_id > Orders.id
+Ref: OrderItems.item_id > Items.id
+Ref: Distributors.user_id > Users.id
 ```
