@@ -1,5 +1,5 @@
 ## Image
-![dbdiagram.io Schema](https://res.cloudinary.com/dkxfjbynk/image/upload/v1716986043/Screenshot_2024-05-29_at_5.33.45_AM_pzajs7.png)
+![dbdiagram.io Schema](https://res.cloudinary.com/dkxfjbynk/image/upload/v1716986682/fe2f88be-0728-4447-830f-30af6155f7db.png)
 ## Raw dbdiagam.io code:
 ```
 Table Users {
@@ -32,6 +32,7 @@ table CartItems {
   id integer [primary key]
   item_id integer
   user_id integer
+  quantity integer
   created_at datetime
   updated_at datetime
 }
