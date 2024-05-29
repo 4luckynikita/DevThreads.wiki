@@ -10,13 +10,6 @@ As mentioned on the homepage, DevThreads is a mock site that sells clothing cate
 * (Extra) A demo user is provided to test functionality
 * (Extra) A demo employee user is provided with elevated management privleges
 
-## Items (CRUD - Full)
-* Users are able to preview items in small containers on the homepage or related pages
-* Users can open the item page to view more info about the item
-* Employee users are able to create new items
-* Employee users can update item details 
-* Employee users are able to delete items from the site
-
 ## Cart Items (CRUD - Full)
 * All signed in users are given a cart for storing Cart Items
 * Users are able to add items to their cart in any quantity (Creating CartItems)
@@ -29,6 +22,12 @@ As mentioned on the homepage, DevThreads is a mock site that sells clothing cate
 * Users are able to alter orders that haven't yet shipped
 * Users can cancel orders that haven't yet shipped
 
+## Reviews (CRUD - Full)
+* Users are able to create reviews for any items they have ordered
+* Users can view reviews left by users under all items
+* Users can edit their existing reviews if change is needed
+* Users can delete their own reviews if necessary
+
 ## Stores (CRUD - Full)
 * Users can view a list of distributors to see who's local to them
 * Users can become distributors and create stores
@@ -36,7 +35,5 @@ As mentioned on the homepage, DevThreads is a mock site that sells clothing cate
 * Store owning users can close up shop and delete their store
 
 ## Bonus Goals
-* Viewing local stock of items for each distributor
 * All image/file hosting done on AWS
-* Users can reorder past orders
-* Users can redeem gift cards
+* The site has a dropdown to filter by item type for easier finding
