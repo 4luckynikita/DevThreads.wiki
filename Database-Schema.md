@@ -1,5 +1,5 @@
 ## Image
-![dbdiagram.io Schema](https://res.cloudinary.com/dkxfjbynk/image/upload/v1716986682/fe2f88be-0728-4447-830f-30af6155f7db.png)
+![dbdiagram.io Schema](https://res.cloudinary.com/dkxfjbynk/image/upload/v1717023384/8c13528b-9a2e-467d-99e7-b572748076f8.png)
 ## Raw dbdiagam.io code:
 ```
 Table Users {
@@ -67,10 +67,23 @@ table Distributors {
   updated_at datetime
 }
 
+table Reviews {
+  id integer [primary key]
+  user_id integer
+  item_id integer
+  rating integer
+  body varchar(255)
+  image_url varchar(255)
+  created_at datetime
+  updated_at datetime
+}
+
 Ref: CartItems.item_id > Items.id
 Ref: CartItems.user_id > Users.id
 Ref: Orders.user_id > Users.id
 Ref: OrderItems.order_id > Orders.id
 Ref: OrderItems.item_id > Items.id
 Ref: Distributors.user_id > Users.id
+Ref: Reviews.user_id > Users.id
+Ref: Reviews.item_id > Items.id
 ```
