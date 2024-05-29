@@ -17,11 +17,11 @@ As mentioned on the homepage, DevThreads is a mock site that sells clothing cate
 * Employee users can update item details 
 * Employee users are able to delete items from the site
 
-## Cart (CRUD - Full)
-* All signed in users are created a cart.
-* Users are able to add items to their cart in any quantity
-* Users are able to adjust quantity of items in their cart
-* Users can clear/delete their whole cart if need be
+## Cart Items (CRUD - Full)
+* All signed in users are given a cart for storing Cart Items
+* Users are able to add items to their cart in any quantity (Creating CartItems)
+* Users are able to adjust quantity of each item in their cart
+* Users can clear individual items/delete their whole cart if need be
 
 ## Orders (CRUD - Full)
 * Users are able to place/create an order through the cart
