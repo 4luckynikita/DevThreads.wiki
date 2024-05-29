@@ -1,4 +1,3 @@
-# Database Schema
 ## Image
 ![dbdiagram.io Schema](https://res.cloudinary.com/dkxfjbynk/image/upload/v1716972483/Screenshot_2024-05-29_at_1.47.53_AM_vpgh11.png)
 ## Raw dbdiagam.io code:
