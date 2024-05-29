@@ -37,7 +37,7 @@
       * So that I can easily log out to keep my information secure.
 
 ## 1: Items (CRUD - Full)
-* Creating Items
+* Creating Items - **Login Required**
   * As a user on an employee account, I want to be able to add new items to the store
     * When I'm on the `/home` page:
       * A "New Item" button shows up on the navbar that leads to a form to add an item
@@ -49,13 +49,72 @@
   * As a user, I want to be able to see a list of all the items
     * When I'm on the `/home` page:
       * I see a clear and concise list of items for sale, in columns, sorted by type
-* Updating Items
+* Updating Items - **Login Required**
   * As a user on an employee account, I want to be able to alter item details
     * When I'm on the `/items/:itemId` page
       * I see a normally hidden edit button that opens a form pre-filled with the item's details
         * Hitting submit, the form hides and the newly updated item is shown.
-* Deleting Items
+* Deleting Items - **Login Required**
   * As a user on an employee account, I want to be able to delete old items
     * When I'm on the `/items/:itemId` page
       * I see a normally hidden delete button that brings up a prompt to confirm deletion
         * Pressing the confirm button deletes the item and redirects to the homepage
+
+## 2. Cart Items (CRUD - Full)
+* _All users have a cart, which is a collection of Cart Items_
+* Creating Cart Items - **Login Required**
+  * As a user, I want to be able to add items to my cart
+    * From the item's `/items/:itemId` page:
+      * I am able to hit the "Add To Cart" button.
+        * This creates a cart item that I can later check out in my cart for
+* Reading Cart Items - **Login Required**
+  * As a user, I want to see what items are in my cart (what Cart Items my user has)
+    * As this will be part of the header, I can go to the footer from any page and click on the cart icon:
+      * This will bring me to the `/cart` page. 
+        * Here, I can view my Cart Items
+* Updating Cart Items - **Login Required**
+  * As a user, I want to add more than the default one of an item to my cart
+    * From the `/cart` page:
+      * I can hit the plus button on an individual item to raise it's quantity
+* Deleting Cart Items - **Login Required**
+  * As a user, I want the ability to remove items from my cart
+    * From the `/cart` page:
+      * I am able to press the X on the item to delete it from my cart.
+
+# 3. Orders (CRUD - Full)
+* Creating an order - **Login Required**
+  * As a user, I want to be able to place an order on my cart of things
+    * From the `/cart` page:
+      * I can hit the "Place Order" button, therefore creating my new order
+* Reading an order - **Login Required**
+  * As a user, I want to be able to view my order(s)
+    * From the `/orders` page:
+      * I have a clear list of my orders sorted newest first
+* Updating an order - **Login Required**
+  * As a user, I want to be able to make alterations to my order
+    * From the `/orders/:orderId` page:
+      * As long as the order has not shipped yet, I can hit the "Edit Order" button.
+        * This brings me to a cart-esque page where I can adjust what I ordered
+* Deleting an order - **Login Required**
+  * As a user, I want to be able to cancel an order that has not yet shipped
+    * From the `/orders/:orderId` page:
+     * I can hit the cancel order button.
+       * This cancels and deletes my order, restocking unshipped items.
+
+# 4. Stores (CRUD - Full)
+* Creating a store - **Login Required**
+  * As a user, I want to be able to become a distributor and open my own store
+    * From the `/stores` page:
+      * I am able to hit the "Create Store" button and fill out the provided form
+* Reading Stores
+  * As a user, I want to view a list of open stores
+    * From the `/stores` page:
+      * I am given a clear and concise list of all stores
+* Updating a store - **Login Required**
+  * As a user who owns the store, I want to be able to alter my store details
+    * From the `/stores/:storeId` page:
+      * I can adjust any store info I want, and hit the "Submit" button to save
+* Deleting a store - **Login Required**
+  * As a user who owns the store, I want to close up shop and delete my store
+    * From the `/stores/:storeId` page:
+      * I can press the "Delete Store" button, and confirm to delete my store off the site
