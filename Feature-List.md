@@ -1,5 +1,5 @@
 # DevThreads Feature List
-As mentioned on the homepage, DevThreads is a mock site that sells clothing catered to stereotypical big city software engineers. DevThreads intends to be along the lines of other clothing brand websites, featuring apparel, a cart, a way to place, and the ability to track these orders. DevThreads is a one stop shop for any pants, flannels, dress shoes, or suits one might want to present their fullstack project while looking stylish!
+As mentioned on the homepage, DevThreads is a mock site that sells clothing catered to stereotypical big city software engineers. DevThreads intends to be along the lines of other clothing brand websites, featuring apparel, a cart, a way to place and the ability to track these orders, as well as in-person locations. DevThreads is a one stop shop for any pants, flannels, dress shoes, or suits one might want to present their fullstack project while looking stylish!
 
 ## Users (CRUD - not for credit)
 * Users are able to view the site without an account
