@@ -36,31 +36,7 @@
     * I can log out of my account and be redirected to the landing page.
       * So that I can easily log out to keep my information secure.
 
-## 1: Items (CRUD - Full)
-* Creating Items - **Login Required**
-  * As a user on an employee account, I want to be able to add new items to the store
-    * When I'm on the `/home` page:
-      * A "New Item" button shows up on the navbar that leads to a form to add an item
-        * So that I can easily add freshly released items
-  * Once an item is added
-    * I am redirected to the `/items/:itemId` page:
-     * From here, I can see what the user sees when looking at this item
-* Reading Items
-  * As a user, I want to be able to see a list of all the items
-    * When I'm on the `/home` page:
-      * I see a clear and concise list of items for sale, in columns, sorted by type
-* Updating Items - **Login Required**
-  * As a user on an employee account, I want to be able to alter item details
-    * When I'm on the `/items/:itemId` page
-      * I see a normally hidden edit button that opens a form pre-filled with the item's details
-        * Hitting submit, the form hides and the newly updated item is shown.
-* Deleting Items - **Login Required**
-  * As a user on an employee account, I want to be able to delete old items
-    * When I'm on the `/items/:itemId` page
-      * I see a normally hidden delete button that brings up a prompt to confirm deletion
-        * Pressing the confirm button deletes the item and redirects to the homepage
-
-## 2. Cart Items (CRUD - Full)
+## 1. Cart Items (CRUD - Full)
 * _All users have a cart, which is a collection of Cart Items_
 * Creating Cart Items - **Login Required**
   * As a user, I want to be able to add items to my cart
@@ -81,7 +57,7 @@
     * From the `/cart` page:
       * I am able to press the X on the item to delete it from my cart.
 
-# 3. Orders (CRUD - Full)
+## 2. Orders (CRUD - Full)
 * Creating an order - **Login Required**
   * As a user, I want to be able to place an order on my cart of things
     * From the `/cart` page:
@@ -101,7 +77,7 @@
      * I can hit the cancel order button.
        * This cancels and deletes my order, restocking unshipped items.
 
-# 4. Stores (CRUD - Full)
+## 3. Stores (CRUD - Full)
 * Creating a store - **Login Required**
   * As a user, I want to be able to become a distributor and open my own store
     * From the `/stores` page:
@@ -118,3 +94,23 @@
   * As a user who owns the store, I want to close up shop and delete my store
     * From the `/stores/:storeId` page:
       * I can press the "Delete Store" button, and confirm to delete my store off the site
+
+## 4. Reviews (CRUD - Full)
+* Creating a review - **Login Required**
+  * As a user, I want to leave a review on a product I purchased
+    * From the `items/:itemId` page:
+      * I click on the "Add Review" button, which brings up a box to leave a review
+        * Upon submission, the review appears on the item's page
+* Reading Reviews
+  * As a user, I want to be able to see what reviews a project has
+    * From the `/items/:itemId` page:
+     * Reviews are displayed at the bottom of the webpage, newest first
+* Updating Reviews - **Login Required**
+  * As a user, I want to be able to change my review if need be
+    * From the `/items/:itemId` page:
+      * I can edit my previously posted review with the "Edit Review" button
+* Deleting Reviews - **Login Required**
+  * As a user, I want to be able to delete my review if need be
+    * From the `/items/:itemId` page:
+      * I can hit the delete review icon and hit confirm to delete my review. 
+   
