@@ -19,13 +19,13 @@ As mentioned on the homepage, DevThreads is a mock site that sells clothing cate
 * Users are able to adjust quantity of items in their cart
 * Users can clear/delete their whole cart if need be
 
-# Orders (CRUD - Full)
+## Orders (CRUD - Full)
 * Users are able to place/create an order through the cart
 * Users have a Orders page to view their orders and which items are in their order
 * Users are able to alter orders that haven't yet shipped
 * Users can cancel orders that haven't yet shipped
 
-# Bonus Goals
+## Bonus Goals
 * All image/file hosting done on AWS
 * Users can reorder past orders
 * Users can redeem gift cards
